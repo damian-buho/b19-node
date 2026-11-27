@@ -91,7 +91,11 @@ ENV APP_ENV=production                              \
 
 COPY --from=b19-node-builder            /usr/local              /usr/local
 COPY --from=b19-node-builder            /export/deps/           /deps/
-COPY --chown=${B19_UID}:${B19_GID}      .container/base/                /
+COPY --chown=${B19_UID}:${B19_GID}      .container/base/app/            /app/
+COPY .container/base/build.d/                                           /build.d/
+COPY .container/base/deps/                                              /deps/
+COPY .container/base/locale/                                            /locale/
+COPY .container/base/tools.d/                                           /tools.d/
 
 USER 0
 
