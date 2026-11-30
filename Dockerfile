@@ -103,7 +103,7 @@ WORKDIR ${B19_HOME}
 
 RUN --mount=type=bind,from=fetch,source=.,target=/fetch                                               \
     --mount=type=cache,target=${B19_DOWNLOAD_PATH},sharing=shared,uid=${B19_UID},gid=${B19_GID}       \
-    --mount=type=cache,target=${B19_NODE_NPM_CACHE},sharing=locked,uid=${B19_UID},gid=${B19_GID}      \
+    --mount=type=cache,id=npm-root,target=${B19_NODE_NPM_CACHE},sharing=locked                        \
     --mount=type=cache,id=apt-cache-${B19_UBUNTU_SERIES}-${TARGETARCH},target=/var/cache/apt,sharing=shared         \
     --mount=type=cache,id=apt-lists-${B19_UBUNTU_SERIES}-${TARGETARCH},target=/var/lib/apt,sharing=shared           \
     --mount=type=tmpfs,target=${B19_TEMP_PATH}                                                        \
