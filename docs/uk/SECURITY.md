@@ -70,6 +70,8 @@ B19 / Node наразі не має програми винагород за в�
 
 | ID | Причина |
 | --- | --- |
+| [CVE-2026-140118](https://nvd.nist.gov/vuln/detail/CVE-2026-140118) | blocked by upstream |
+| [CVE-2026-140119](https://nvd.nist.gov/vuln/detail/CVE-2026-140119) | blocked by upstream |
 | [CVE-2026-140229](https://nvd.nist.gov/vuln/detail/CVE-2026-140229) | blocked by upstream |
 | [CVE-2026-140230](https://nvd.nist.gov/vuln/detail/CVE-2026-140230) | blocked by upstream |
 | [CVE-2026-140231](https://nvd.nist.gov/vuln/detail/CVE-2026-140231) | blocked by upstream |
@@ -92,12 +94,14 @@ B19 / Node наразі не має програми винагород за в�
 | [CVE-2026-140252](https://nvd.nist.gov/vuln/detail/CVE-2026-140252) | blocked by upstream |
 | [GHSA-3wwj-8j6r-q339](https://github.com/advisories/GHSA-3wwj-8j6r-q339) | blocked by upstream |
 | [GHSA-4pf9-5fpx-xmr6](https://github.com/advisories/GHSA-4pf9-5fpx-xmr6) | blocked by upstream |
+| [GHSA-5qxq-cgm8-6j7r](https://github.com/advisories/GHSA-5qxq-cgm8-6j7r) | blocked by upstream |
 | [GHSA-6wwr-g865-f46r](https://github.com/advisories/GHSA-6wwr-g865-f46r) | blocked by upstream |
 | [GHSA-7c32-79xj-j3jp](https://github.com/advisories/GHSA-7c32-79xj-j3jp) | blocked by upstream |
 | [GHSA-9hmx-4f52-v64x](https://github.com/advisories/GHSA-9hmx-4f52-v64x) | blocked by upstream |
 | [GHSA-25mm-r35j-6hgm](https://github.com/advisories/GHSA-25mm-r35j-6hgm) | blocked by upstream |
 | [GHSA-72fp-85cc-g945](https://github.com/advisories/GHSA-72fp-85cc-g945) | blocked by upstream |
 | [GHSA-98v3-7xjr-fg83](https://github.com/advisories/GHSA-98v3-7xjr-fg83) | blocked by upstream |
+| [GHSA-343g-5v7x-x325](https://github.com/advisories/GHSA-343g-5v7x-x325) | blocked by upstream |
 | [GHSA-9239-v992-p74f](https://github.com/advisories/GHSA-9239-v992-p74f) | blocked by upstream |
 | [GHSA-ffhw-4r4q-5cwv](https://github.com/advisories/GHSA-ffhw-4r4q-5cwv) | blocked by upstream |
 | [GHSA-gvrf-jx37-rjv5](https://github.com/advisories/GHSA-gvrf-jx37-rjv5) | blocked by upstream |
