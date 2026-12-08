@@ -10,8 +10,8 @@ apiVersion: v2
 name: node
 description: Community-maintained distribution of Node.js based on B19/Ubuntu
 type: application
-version: 0.12.1
-appVersion: 0.12.1
+version: 0.12.2
+appVersion: 0.12.2
 kubeVersion: '>=1.30.0-0'
 sources:
   - https://github.com/damian-buho/b19-node
@@ -29,5 +29,5 @@ dependencies:
 annotations:
   artifacthub.io/images: |
     - name: node
-      image: docker.io/damianbuho/b19-node:0.12.1-n24
+      image: docker.io/damianbuho/b19-node:0.12.2-n24
   artifacthub.io/license: MIT
